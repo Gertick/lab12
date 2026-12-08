@@ -1,0 +1,3 @@
+﻿  code.c
+D:\ВГТУ\ОПиА\Курсовой\lab12\lab12\code.c(21,16): warning C4305: инициализация: усечение из "double" в "float"
+  lab12.vcxproj -> D:\ВГТУ\ОПиА\Курсовой\lab12\x64\Debug\lab12.exe
